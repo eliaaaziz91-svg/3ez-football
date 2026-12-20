@@ -1,1 +1,1 @@
-# 3ez-football
+# 3ezo-football
